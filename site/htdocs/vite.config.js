@@ -8,10 +8,14 @@ import UnoCSS from 'unocss/vite'
 
 // SvelteKit has no index.html, so the `transformIndexHtml` hooks of the UnoCSS plugins are never used;
 // leaving them makes SvelteKit print a `transform_index_html_unsupported` warning.
-const uno = UnoCSS().map((plugin) => {
-  delete plugin.transformIndexHtml
-  return plugin
-})
+// Also drop `unocss:sveltekit-compat`: its `configResolved` hook checks for `vite-plugin-sveltekit-compile`
+// (not present in SvelteKit 3) and restores `transformIndexHtml` onto the plugins when not found.
+const uno = UnoCSS()
+  .filter((plugin) => plugin.name !== 'unocss:sveltekit-compat')
+  .map((plugin) => {
+    delete plugin.transformIndexHtml
+    return plugin
+  })
 
 export default defineConfig({
   plugins: [

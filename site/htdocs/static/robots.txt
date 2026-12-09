@@ -2,3 +2,4 @@
 User-agent: *
 Disallow: /admin/
 Sitemap: https://www.zeppreader.com/sitemap.xml
+Rss: https://www.zeppreader.com/rss.xml
