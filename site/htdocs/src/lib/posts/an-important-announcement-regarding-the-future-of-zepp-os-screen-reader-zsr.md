@@ -1,5 +1,5 @@
 ---
-title: An Important Announcement Regarding the Future of Zepp OS Screen Reader (ZSR)
+title: Zepp OS Screen Reader (ZSR) Source Code for Sale
 date: 2026-11-19T10:30:00
 preview: The NVC Development Team explains why it is looking to transfer the ZSR project codebase to a capable third party, and shares the terms for anyone interested.
 ---
