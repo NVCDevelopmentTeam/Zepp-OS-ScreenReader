@@ -57,7 +57,7 @@
         <div></div>
       {/if}
 
-      <div class="text-xs font-black text-gray-600 dark:text-gray-400 uppercase tracking-[0.3em] bg-gray-50 dark:bg-white/5 px-6 py-2 rounded-full" aria-current="page">
+      <div class="text-xs font-black text-gray-600 dark:text-gray-400 uppercase tracking-[0.3em] bg-gray-50 dark:bg-white/5 px-6 py-2 rounded-full">
         Page {data.page}
       </div>
 

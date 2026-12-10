@@ -34,8 +34,6 @@
         <div 
             id={`content-${id}`}
             class="px-7 pb-8 animate-in fade-in slide-in-from-top-4 duration-500"
-            role="region"
-            aria-labelledby={`button-${id}`}
         >
             <div class="pt-4 border-t border-gray-100 dark:border-white/5 mt-2">
                 {@render children?.()}

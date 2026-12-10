@@ -30,7 +30,7 @@
   <div class="flex flex-1">
     <!-- Admin Sidebar: Only for Admin area -->
     <aside class="w-64 hidden lg:block bg-white dark:bg-dark-900 border-r border-gray-200 dark:border-dark-800 p-6">
-      <nav class="space-y-1" aria-label="Admin Navigation">
+      <nav class="space-y-1" aria-label="Admin">
         <a href="/admin/" class="flex items-center gap-3 px-4 py-2 rounded-xl bg-blue-50 dark:bg-blue-900/20 text-blue-700 dark:text-blue-400 font-bold text-sm" aria-current="page">
           <span class="i-lucide-layout-dashboard w-4 h-4" aria-hidden="true"></span>
           Dashboard

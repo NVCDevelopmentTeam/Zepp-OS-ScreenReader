@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@sveltia/cms':
-        specifier: ^5.6.8
-        version: 5.6.8
+        specifier: ^5.7.0
+        version: 5.7.0
     devDependencies:
       '@eslint/compat':
         specifier: ^2.1.1
@@ -623,8 +623,8 @@ packages:
       svelte: ^5.46.4
       vite: ^8.0.0-beta.7 || ^8.0.0
 
-  '@sveltia/cms@5.6.8':
-    resolution: {integrity: sha512-iHgYGqJbl0NHTTOUfEUF8V7Nf0SgmC0/MN/eeXEnPpxslEc01e/EZrYRCdbilESYheZGPqb9qRqMV/8Oaoo8dw==}
+  '@sveltia/cms@5.7.0':
+    resolution: {integrity: sha512-nTx2lhyN8SN5kojyekAVVI0qKtluauTrMY+BF2vznE4JDGZzM/9EWe3VO/T3a6F4QX4mB86tRz1fyOi+D8YHlg==}
     peerDependencies:
       '@types/react': ^19.3.3
     peerDependenciesMeta:
@@ -1349,8 +1349,8 @@ packages:
       vite:
         optional: true
 
-  minimatch@11.0.11:
-    resolution: {integrity: sha512-GGZfWn3zoRfFgA8C/jQuw2NYC9NRF8T9NpQARab2t1QDZg5zTnfOMtq/1RzIVv0/L5AAdtEZOguGVfQYCws6bQ==}
+  minimatch@11.0.12:
+    resolution: {integrity: sha512-dGyog28vhmnAFXZovYZ1g2HRZoWBXiVSkNSttBGkPU/1u33JN7ZX/iY+xsXbrDcTkkFfeG9kLrJ89IuHZvoxRg==}
     engines: {node: 20 || >=22}
 
   mri@1.2.0:
@@ -1777,7 +1777,7 @@ snapshots:
     dependencies:
       '@eslint/object-schema': 3.0.5
       debug: 4.4.3
-      minimatch: 11.0.11
+      minimatch: 11.0.12
     transitivePeerDependencies:
       - supports-color
 
@@ -2100,7 +2100,7 @@ snapshots:
       vite: 8.4.2(jiti@2.7.0)
       vitefu: 1.1.4(vite@8.4.2(jiti@2.7.0))
 
-  '@sveltia/cms@5.6.8':
+  '@sveltia/cms@5.7.0':
     dependencies:
       '@shikijs/langs': 4.6.1
       '@shikijs/themes': 4.6.1
@@ -2281,7 +2281,7 @@ snapshots:
       '@typescript-eslint/types': 8.75.0
       '@typescript-eslint/visitor-keys': 8.75.0
       debug: 4.4.3
-      minimatch: 11.0.11
+      minimatch: 11.0.12
       semver: 7.8.6
       tinyglobby: 0.2.17
       ts-api-utils: 2.5.0(typescript@6.0.3)
@@ -2699,7 +2699,7 @@ snapshots:
       imurmurhash: 0.1.4
       is-glob: 4.0.3
       json-stable-stringify-without-jsonify: 1.0.1
-      minimatch: 11.0.11
+      minimatch: 11.0.12
       natural-compare: 1.4.0
       optionator: 0.9.4
     optionalDependencies:
@@ -2944,7 +2944,7 @@ snapshots:
       svelte: 5.60.2(@typescript-eslint/types@8.75.0)
       vite: 8.4.2(jiti@2.7.0)
 
-  minimatch@11.0.11:
+  minimatch@11.0.12:
     dependencies:
       '@isaacs/nonrecursive-glob-match': 1.1.0
       brace-expansion: 5.1.4
